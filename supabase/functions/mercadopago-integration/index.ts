@@ -43,6 +43,14 @@ const PLANS_CATALOG: Record<string, PlanSpec> = {
     days: 365,
     title: "Gestão Igreja - Super Oferta Anual (1º Ano)",
   },
+  promo: {
+    dbPlan: "starter",
+    billingCycle: "annual",
+    chargeAmount: 1800,
+    monthlyEquivalent: 150,
+    days: 365,
+    title: "Gestão Igreja - Super Oferta Anual (1º Ano)",
+  },
   starter: {
     dbPlan: "starter",
     billingCycle: "monthly",
