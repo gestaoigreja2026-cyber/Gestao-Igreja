@@ -340,7 +340,7 @@ export default function Landing() {
                 </div>
               ))}
               <div className="pl-6 text-sm font-bold text-muted-foreground flex items-center">
-                +500 Igrejas Gerenciadas
+                Gerencie quantas igrejas e pessoas quiser
               </div>
             </div>
 
